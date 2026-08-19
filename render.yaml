@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: earthquake-dashboard
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: bokeh serve main.py --address 0.0.0.0 --port $PORT --allow-websocket-origin="*"
